@@ -1,0 +1,25 @@
+---
+description: Project rules for Frontend-Ai-Capstone
+alwaysApply: true
+---
+
+# Project Rules
+
+## Stack
+- Node.js
+- JavaScript
+- Git
+- GitHub
+
+## Coding Style
+- Use modern ES6+ syntax.
+- Prefer async/await.
+- Keep functions small.
+- Use meaningful variable names.
+
+## Git
+- Follow Conventional Commits.
+
+## AI Assistant
+- Explain major changes before editing.
+- Suggest improvements where appropriate.
