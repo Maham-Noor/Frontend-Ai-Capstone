@@ -2,6 +2,17 @@
 
 This repository contains my capstone project for the Frontend AI Engineering Internship.
 
+## Developer Dashboard CLI
+
+A cyberpunk-themed terminal dashboard built with Node.js.
+
+### Quick Start
+
+```bash
+npm install
+npm start
+```
+
 ## Phase 1: Setup
 
 This phase focuses on preparing a professional AI-assisted development environment.
